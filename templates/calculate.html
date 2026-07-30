@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card">
+    <h2>Performans Girişi</h2>
+
+    <form method="POST">
+        <input name="weight" placeholder="Kilo (kg)" required>
+        <input name="sleep" placeholder="Uyku (saat)" required>
+        <input name="calories" placeholder="Kalori" required>
+        <input name="protein" placeholder="Protein (g)" required>
+
+        <select name="workout">
+            <option value="evet">Antrenman Yaptım</option>
+            <option value="hayır">Antrenman Yapmadım</option>
+        </select>
+
+        <button type="submit">Kaydet</button>
+    </form>
+</div>
+
+{% endblock %}

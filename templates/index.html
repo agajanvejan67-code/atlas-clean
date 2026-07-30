@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card">
+    <h2 style="margin-bottom:10px;">Bugünkü Performans</h2>
+
+    <div style="margin-bottom:15px;">
+        <small>Genel Ortalama</small>
+        <h3>{{ average }}</h3>
+    </div>
+
+    <div>
+        <small>Son 7 Gün</small>
+        <h3>{{ last7_average }}</h3>
+    </div>
+
+    <div style="margin-top:10px;">
+        <small>🔥 Streak</small>
+        <h3>{{ current_streak }} gün</h3>
+    </div>
+</div>
+
+<div style="display:flex; justify-content:space-between; gap:10px;">
+    <div class="card" style="flex:1; text-align:center;">
+        <small>Ortalama</small>
+        <h2>{{ average }}</h2>
+    </div>
+
+    <div class="card" style="flex:1; text-align:center;">
+        <small>7 Gün</small>
+        <h2>{{ last7_average }}</h2>
+    </div>
+</div>
+
+<br>
+<a href="/checkin">
+    <button type="button">Günlük Check-in</button>
+</a>
+
+{% endblock %}

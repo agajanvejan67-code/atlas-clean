@@ -1,0 +1,15 @@
+2026-07-26 | Kilo:86.0 | Uyku:7.0 | Kalori:3100 | Protein:180 | Skor:75 | Tip:Disiplinli
+2026-07-26 | Kilo:86.0 | Uyku:7.0 | Kalori:3100 | Protein:180 | Skor:75 | Tip:Disiplinli
+2026-07-26 | Kilo:86.0 | Uyku:3.0 | Kalori:3000 | Protein:180 | Skor:25 | Tip:Kaytaran
+2026-07-26 | Kilo:86.0 | Uyku:7.0 | Kalori:3000 | Protein:180 | Skor:50 | Tip:Dengeli
+2026-07-26 | Kilo:87.0 | Uyku:3.0 | Kalori:3100 | Protein:180 | Skor:50 | Tip:Dengeli
+2026-07-26 | Kilo:86.0 | Uyku:3.0 | Kalori:4000 | Protein:190 | Skor:50 | Tip:Dengeli
+2026-07-26 | Kilo:90.0 | Uyku:5.0 | Kalori:3000 | Protein:120 | Skor:0 | Tip:Kaytaran
+2026-07-26 | Kilo:90.0 | Uyku:3.0 | Kalori:1200 | Protein:100 | Skor:0 | Tip:Kaytaran
+2026-07-26 | Kilo:86.0 | Uyku:7.0 | Kalori:3000 | Protein:180 | Skor:75 | Tip:Disiplinli
+2026-07-26 | Kilo:87.0 | Uyku:7.0 | Kalori:1200 | Protein:120 | Skor:50 | Tip:Dengeli
+2026-07-26 | Kilo:90.0 | Uyku:6.0 | Kalori:2000 | Protein:120 | Skor:25 | Tip:Kaytaran
+2026-07-26 | Kilo:86.0 | Uyku:7.0 | Kalori:2100 | Protein:180 | Skor:75 | Tip:Disiplinli
+2026-07-26 | Kilo:87.0 | Uyku:7.0 | Kalori:2100 | Protein:180 | Skor:50 | Tip:Dengeli
+2026-07-26 | Kilo:87.0 | Uyku:7.0 | Kalori:3200 | Protein:129 | Skor:75 | Tip:Disiplinli
+2026-07-26 | Kilo:86.0 | Uyku:7.0 | Kalori:2100 | Protein:180 | Skor:75 | Tip:Disiplinli

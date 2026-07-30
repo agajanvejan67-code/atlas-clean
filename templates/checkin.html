@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card" style="padding:15px; height:65vh; overflow-y:auto;" id="chatBox">
+
+{% if rows %}
+    {% for row in rows %}
+        <div style="text-align:right; margin-bottom:10px;">
+            <div style="display:inline-block; background:#3b82f6; padding:10px 15px; border-radius:15px;">
+                {{ row[0] }}
+            </div>
+        </div>
+
+        <div style="text-align:left; margin-bottom:15px;">
+            <div style="display:inline-block; background:rgba(255,255,255,0.1); padding:10px 15px; border-radius:15px;">
+                {{ row[1] }}
+            </div>
+        </div>
+    {% endfor %}
+{% endif %}
+
+    {% if coach_message %}
+        <div style="text-align:left; margin-top:10px;">
+            <div style="display:inline-block; background:rgba(255,255,255,0.1); padding:10px 15px; border-radius:15px;">
+                {{ coach_message }}
+            </div>
+        </div>
+    {% endif %}
+
+</div>
+
+
+<div style="margin-top:10px;">
+    <form method="POST">
+        <textarea name="message" placeholder="Bugün nasılsın? Atlas'a yaz..." required></textarea>
+        <button type="submit">Gönder</button>
+    </form>
+</div>
+
+{% endblock %}

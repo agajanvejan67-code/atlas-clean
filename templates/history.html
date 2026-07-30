@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card">
+    <h2>Performans Analizi</h2>
+
+    <h3>Genel Ortalama: {{ average }}</h3>
+    <h3>Son 7 Gün Ortalaması: {{ last7_average }}</h3>
+    <h3>🔥 Günlük Streak: {{ current_streak }} gün</h3>
+    <h3>🏆 Rozetin: {{ badge }}</h3>
+    <div class="card" style="margin-top:20px;">
+     <h3>🧠 Günlük Koç Mesajı</h3>
+     <p>{{ coach_message }}</p>
+    </div>
+    <h3>{{ trend }}</h3>
+    <p>{{ performance_comment }}</p>
+
+    <br>
+
+    <canvas id="scoreChart"></canvas>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    const ctx = document.getElementById('scoreChart').getContext('2d');
+    const scoreChart = new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: {{ dates|tojson }},
+            datasets: [{
+                label: 'Disiplin Skoru',
+                data: {{ scores|tojson }},
+                borderColor: '#6366f1',
+                borderColor: '#6366f1',
+                pointBackgroundColor: '#ffffff',
+                pointRadius: 5,
+                pointHoverRadius: 7,
+                backgroundColor: 'rgba(59,130,246,0.2)',
+                tension: 0.4,
+                fill: true
+            }]
+        },
+        options: {
+            scales: {
+                y: {
+                    min: 0,
+                    max: 100
+                }
+            }
+        }
+    });
+</script>
+
+{% endblock %}

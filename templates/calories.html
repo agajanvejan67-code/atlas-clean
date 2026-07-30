@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card">
+    <h2>Günlük Kalori Girişi</h2>
+
+    {% if tdee %}
+        <h3>🔥 Günlük Hedef: {{ tdee }} kcal</h3>
+        <p>Protein: {{ protein_target }} g</p>
+        <p>Karbonhidrat: {{ carbs_target }} g</p>
+        <p>Yağ: {{ fat_target }} g</p>
+    {% else %}
+        <p>Profil bilgilerini girerek otomatik hedef hesapla.</p>
+    {% endif %}
+
+    <form method="POST">
+        <input name="calories" type="number" placeholder="Toplam kalori" required>
+        <input name="protein" type="number" placeholder="Protein (g)" required>
+        <input name="carbs" type="number" placeholder="Karbonhidrat (g)" required>
+        <input name="fat" type="number" placeholder="Yağ (g)" required>
+        <button type="submit">Kaydet</button>
+    </form>
+</div>
+
+<div class="card" style="margin-top:20px;">
+    <h3>Son 7 Gün</h3>
+
+    {% if rows %}
+        {% for row in rows %}
+            <div style="margin-bottom:10px;">
+                <b>{{ row[4] }}</b><br>
+                Kalori: {{ row[0] }} kcal |
+                Protein: {{ row[1] }} g |
+                Carb: {{ row[2] }} g |
+                Fat: {{ row[3] }} g
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>Henüz giriş yok.</p>
+    {% endif %}
+
+</div>
+
+{% endblock %}
